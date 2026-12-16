@@ -33,7 +33,7 @@
         "reset": "pnpm run clean; rimraf node_modules"
     },
     "dependencies": {
-        "detect-indent": "7.0.1",
+        "detect-indent": "8.0.0",
         "detect-newline": "4.0.1",
         "git-hooks-list": "4.1.1",
         "is-plain-obj": "4.1.0",
