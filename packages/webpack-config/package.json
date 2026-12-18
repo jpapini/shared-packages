@@ -59,7 +59,7 @@
         "run-script-webpack-plugin": "0.2.3",
         "swc-loader": "0.2.6",
         "tailwindcss": "4.1.11",
-        "ts-loader": "9.5.2",
+        "ts-loader": "10.0.0",
         "tsconfig-paths-webpack-plugin": "4.2.0",
         "url-loader": "4.1.1",
         "webpack-bundle-analyzer": "4.10.2",
